@@ -1,0 +1,29 @@
+.footer {
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-muted);
+}
+
+.footer__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--space-xl) var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.footer__logo {
+  font-weight: 700;
+  color: var(--color-text-inverted);
+}
+
+.footer__description {
+  font-size: 0.9rem;
+  max-width: 400px;
+}
+
+.footer__copy {
+  font-size: 0.8rem;
+  border-top: 1px solid var(--color-border-dark);
+  padding-top: var(--space-sm);
+}
